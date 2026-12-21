@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "title": "Taco Bell",
+      "resultType": "place",
+      "address": { "label": "Taco Bell, 3195 Market St, San Diego, CA 92102, United States" },
+      "position": { "lat": 32.71137, "lng": -117.12541 }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+// All services used by the demo except geocoding are pointed at local fixtures.
+const apiRoot = `${window.location.origin}/__demo_api__/`;
+window.COMMA_URL_ROOT = apiRoot;
+window.ATHENA_URL_ROOT = apiRoot;
+window.BILLING_URL_ROOT = apiRoot;
+window.DEMO_AUTH_TOKEN = 'test-fixture';
+window.MAPBOX_TOKEN = `pk.${window.btoa('{}')}.fixture`;
+window.HERE_API_KEY = 'test-fixture';
+window.MAPBOX_STYLE = { version: 8, sources: {}, layers: [] };

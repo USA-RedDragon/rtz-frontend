@@ -8,7 +8,8 @@ export default defineConfig({
   reporterOptions: {
     reporterEnabled: 'cypress-mochawesome-reporter, mocha-junit-reporter',
     mochaJunitReporterReporterOptions: {
-      mochaFile: 'reports/e2e/junit.xml',
+      // Cypress creates one reporter per spec; keep every spec's results.
+      mochaFile: 'reports/e2e/junit-[hash].xml',
     },
     cypressMochawesomeReporterReporterOptions: {
       charts: true,

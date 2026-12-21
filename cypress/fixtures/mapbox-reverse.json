@@ -1,0 +1,58 @@
+{
+  "-117.12547,32.71137": {
+    "features": [{
+      "text": "Market Street",
+      "context": [
+        { "id": "neighborhood.1", "text": "Stockton" },
+        { "id": "postcode.1", "text": "92102" },
+        { "id": "place.1", "text": "San Diego" },
+        { "id": "region.1", "text": "California", "short_code": "US-CA" },
+        { "id": "country.1", "text": "United States" }
+      ]
+    }]
+  },
+  "-117.166409,32.731369": {
+    "features": [{
+      "text": "West Laurel Street",
+      "context": [
+        { "id": "postcode.2", "text": "92101" },
+        { "id": "place.1", "text": "San Diego" },
+        { "id": "region.1", "text": "California", "short_code": "US-CA" },
+        { "id": "country.1", "text": "United States" }
+      ]
+    }]
+  },
+  "-77.036551,38.898104": {
+    "features": [{
+      "text": "Pennsylvania Avenue Northwest",
+      "context": [
+        { "id": "postcode.3", "text": "20037" },
+        { "id": "place.2", "text": "Washington" },
+        { "id": "region.2", "text": "District of Columbia", "short_code": "US-DC" },
+        { "id": "country.1", "text": "United States" }
+      ]
+    }]
+  },
+  "-0.10664,51.514209": {
+    "features": [{
+      "text": "Fleet Street",
+      "context": [
+        { "id": "postcode.4", "text": "EC4Y 1HY" },
+        { "id": "place.3", "text": "London" },
+        { "id": "region.3", "text": "England", "short_code": "GB-ENG" },
+        { "id": "country.2", "text": "United Kingdom" }
+      ]
+    }]
+  },
+  "-2.076843,51.894799": {
+    "features": [{
+      "text": "Montpellier Drive",
+      "context": [
+        { "id": "postcode.5", "text": "GL50 1TX" },
+        { "id": "place.4", "text": "Cheltenham" },
+        { "id": "region.3", "text": "England", "short_code": "GB-ENG" },
+        { "id": "country.2", "text": "United Kingdom" }
+      ]
+    }]
+  }
+}
